@@ -1,0 +1,17 @@
+﻿Moody`s,S&P,Fitch,Description,Grade
+"Ba1, Ba2,","BB+, BB,","BB+, BB,","Speculative elements, issuer",
+Ba3,BB-,BB-,faces major uncertainties and,
+,,,adverse conditions,
+,,,,Non-
+"B1, B2, B3","B+, B, B-","B+, B, B-","High credit risk, but issuer still",
+,,,,Investment
+,,,able to meet its financial,
+,,,,Grade
+,,,commitments,
+"Caa1, Caa1, Caa3","CCC+, CCC,",CCC,Issuer currently highly,
+,CCC-,,"vulnerable, default likely",
+Ca,CC,CC,Issuer currently highly,
+,,,vulnerable near default,
+C,"R, SD, D","C, RD, D","Lowest rating, typically in",
+,,,"default on some (SD, RD) or all",
+,,,its financial obligations,

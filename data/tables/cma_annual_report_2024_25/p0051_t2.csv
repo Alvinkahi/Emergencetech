@@ -1,0 +1,7 @@
+﻿Probability,Description,,Risk,,Opportunity,Consideration
+,,,Score,,Score,
+Almost Certain,90% or greater chance of the event occurring during the life of the objective,5,,5,,The risk/ opportunity event has occurred during the last 3-6 months or is certain to occur in the next 3-6 months
+Highly Likely,65% to 90% chance of the event occurring during the life of the objective,4,,4,,There is a history of frequent occurrence. The risk/ opportunity event has occurred during the last 6-12 months or may occur in the next 6-12 months
+Likely,35% to 65% chance of the event occurring during the life of the objective,3,,3,,There is a history of casual occurrence. The risk/ opportunity event has occurred during the last 12-36 months or may occur in the next 12-36 months
+Unlikely,10% to 35% chance of the event occurring during the life of the objective,2,,2,,The risk/ opportunity event occurs from time to time. The event has occurred during the last 36-60 months or may occur in the next 36-60 months
+Rare,Less than 10% chance of the event occurring during the life of the objective,1,,1,,The risk/ opportunity event has not occurred in CMA but has occurred in other similar organizations. The risk event may occur beyond the next 60 months

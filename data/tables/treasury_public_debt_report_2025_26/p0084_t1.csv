@@ -1,0 +1,10 @@
+﻿Moody`s,S&P,Fitch,Description,Grade
+Aaa,AAA,AAA,"Highest credit quality,",Investment
+,,,minimum credit risk,
+,,,,Grade
+"Aa1, Aa2,","AAA+, AA,","AAA+, AA,","Very high credit quality, very",
+Aa3,AA-,AA-,low credit risk,
+"A1, A2, A3","A+, A, A-","A+, A, A-",High credit quality (upper-,
+,,,medium grade),
+"Baa1, Baa2, Baa3","BBB+, BBB,","BBB+, BBB,","Good credit quality, currently",
+,BBB-,BBB-,low credit risk,

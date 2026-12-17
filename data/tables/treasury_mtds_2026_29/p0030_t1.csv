@@ -1,0 +1,16 @@
+﻿Risk Indicator,,Current,S2
+Nominal debt as percent of GDP,,66.9*,62.3
+Present value debt as percent of GDP,,61.8*,58.2
+Interest payment as percent of GDP,,5.9,5.4
+Implied interest rate (percent),,8.8,9.5
+Refinancing risk,Debt maturing in 1yr (percent of total),13.3,13.4
+,Debt maturing in 1yr (% of GDP),10.0,8.4
+,ATM External Portfolio (years),10.0,8.9
+,ATM Domestic Portfolio (years),6.4,7.6
+,ATM Total Portfolio (years),8.3,8.2
+Interest rate risk,ATR (years),7.4,7.8
+,Debt refixing in 1yr (percent of total),24.9,18.8
+,Fixed rate debt incl T-bills (percent of total),86.6,93.7
+,T-bills (percent of total),7.3,5.3
+FX risk,FX debt as % of total,47.0,39.9
+,ST FX debt as % of reserves,40.5,31.2

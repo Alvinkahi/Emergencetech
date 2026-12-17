@@ -1,0 +1,6 @@
+﻿Scenario,Description,Temperature Change Degrees Celsius,
+,,2021-2050,2021-2100
+Paris:,It assumes that countries will maintain their current climate mitigation policies and will take additional actions to meet their Paris Agreement commitments.,1.0,1.0
+Moderate:,It assumes that countries will maintain their current climate mitigation policies but will not take additional actions to meet their Paris Agreement commitments.,1.2,1.6
+High:,"Countries reduce their current climate mitigation efforts, resulting in limited energy efficiency enhancements and continued reliance on fossil fuels.",1.4,2.2
+H ot:,"This scenario follows the emissions path of the high scenario. However, it adopts the 90th percentile of temperature increase among all climate models rather than the average temperature projection.",1.9,2.9

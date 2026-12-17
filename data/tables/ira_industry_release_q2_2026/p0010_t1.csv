@@ -1,0 +1,11 @@
+﻿Ratio,Definition,Usual/ Global Normal Range
+Retention Ratio,(Net premium/Gross Premium) *100,
+Net Incurred claims ratio (GB),(Net Incurred Claims/ Net Earned Premium) *100,50% to 70%
+Net Commission ratio (GB),(Net Commissions/ Net Earned Premium) *100,<=10%
+Net Commission Ratio (LT),(Net Commissions/ Net premium) *100,
+Management Expense Ratio (GB),(Management expense/ Net earned premium) *100,<=25%
+Management Expense Ratio (LT),(Management expense/ Net premium) *100,<=25%
+Combined Ratio (GB),(Net incurred claims ratio + Net commissions ratio + Management expense ratio),<110%
+Shareholders’ funds to Total assets,(Shareholders’ funds / Total assets) *100,
+Return on Assets (ROA),(Profit before tax/average total assets) *100,
+Return on equity (ROE),(Profit after tax/average equity) *100,0% to 15%
